@@ -330,6 +330,7 @@ QUICK REFERENCE
 -w  = Wordlist location
 -x  = File extensions
 dir = Directory enumeration mode
+-b = ignore the status codes 
 
 ========================================
 
